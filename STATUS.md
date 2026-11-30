@@ -1,7 +1,7 @@
-# Paper bot status - 2026-11-29
+# Paper bot status - 2026-11-30
 
 **Account value: $9,101.53**  (started at $10,000)
-Cash: $9,101.53  |  Run #129
+Cash: $9,101.53  |  Run #130
 
 | Coin | Signal | Position |
 |---|---|---|
